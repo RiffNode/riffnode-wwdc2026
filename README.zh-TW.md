@@ -313,6 +313,13 @@ RiffNode 獲 Apple 選為 **2026 Swift Student Challenge 得獎作品** —— �
 
 ### 媒體報導與校方專訪
 
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/ntou-homepage-feature.jpg" alt="國立臺灣海洋大學首頁輪播：海大梁祐嘉開發吉他效果器 APP 獲蘋果 WWDC26 學生挑戰賽獎"><br><sub>登上<a href="https://www.ntou.edu.tw">國立臺灣海洋大學</a>首頁焦點</sub></td>
+    <td width="50%"><img src="screenshots/ntou-csie-homepage-feature.jpg" alt="國立臺灣海洋大學資訊工程學系首頁輪播：海大梁祐嘉開發吉他效果器 APP 獲蘋果 WWDC26 學生挑戰賽獎"><br><sub>登上<a href="https://cse.ntou.edu.tw">海大資工系</a>首頁焦點</sub></td>
+  </tr>
+</table>
+
 | 日期 | 媒體／單位 | 報導／影片 |
 |---|---|---|
 | 2026-07-22 | 國立臺灣海洋大學資工系（YouTube） | [相信自己，海大資工可以幫助你](https://www.youtube.com/watch?v=r2JHqG0WFHk) |
@@ -347,5 +354,5 @@ RiffNode 獲 Apple 選為 **2026 Swift Student Challenge 得獎作品** —— �
 RiffNode 原始碼以 [MIT 授權](LICENSE) 釋出。App 不內含任何第三方音檔。
 
 <p align="center">
-  由梁祐嘉（Jesse）用 ❤️ 和無數次的回授製作
+  由梁祐嘉（Jesse）用 ❤️ 為音樂而作
 </p>

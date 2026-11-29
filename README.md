@@ -311,6 +311,13 @@ It brings low-level signal processing, computer vision and on-device AI together
 
 ### In the news
 
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/ntou-homepage-feature.jpg" alt="National Taiwan Ocean University (NTOU) homepage banner featuring Yu-Jia Liang playing guitar with RiffNode for the WWDC26 Swift Student Challenge"><br><sub>Featured on the <a href="https://www.ntou.edu.tw">NTOU</a> homepage</sub></td>
+    <td width="50%"><img src="screenshots/ntou-csie-homepage-feature.jpg" alt="NTOU Department of Computer Science and Engineering homepage banner featuring Yu-Jia Liang and RiffNode"><br><sub>Featured on the <a href="https://cse.ntou.edu.tw">NTOU CSIE</a> homepage</sub></td>
+  </tr>
+</table>
+
 | Date | Outlet | Article / Feature |
 |---|---|---|
 | 2026-07-22 | NTOU CSIE (YouTube) | [相信自己，海大資工可以幫助你](https://www.youtube.com/watch?v=r2JHqG0WFHk) |
@@ -345,5 +352,5 @@ It brings low-level signal processing, computer vision and on-device AI together
 RiffNode source code is released under the [MIT License](LICENSE). No third-party audio is bundled.
 
 <p align="center">
-  Made with ❤️ and a lot of feedback loops by Jesse
+  Made with ❤️ for music by Jesse
 </p>
