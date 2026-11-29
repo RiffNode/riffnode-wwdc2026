@@ -2,7 +2,7 @@
 .build/
 *.xcuserstate
 xcuserdata/
-.DS_Store
+.claude/
 
 # Local demo recordings – never committed or bundled
 demo-riffs/

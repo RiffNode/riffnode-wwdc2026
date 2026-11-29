@@ -264,7 +264,7 @@ open riffnode-wwdc2026/RiffNode.swiftpm
 
 ## Swift Student Challenge 2026
 
-RiffNode 獲 Apple 選為 **2026 Swift Student Challenge 得獎作品** —— 全球 350 位得主之一，也是今年台灣的 8 位得主之一。
+RiffNode 獲 Apple 選為 **2026 Swift Student Challenge 得獎作品** —— 全球 350 位得主之一，也是今年台灣的 8 位得主之一（亦收錄於 [wwdc/2026](https://github.com/wwdc/2026) 社群名錄）。
 
 <p align="center">
   <img src="screenshots/wwdc26-keynote-winners-wall.jpg" width="860" alt="WWDC26 舞台上的得獎名單牆，標出 Yu-Jia, Taiwan">
@@ -309,29 +309,32 @@ RiffNode 獲 Apple 選為 **2026 Swift Student Challenge 得獎作品** —— �
 | 使用 **Swift Playgrounds 4.6+ 或 Xcode 26+** 製作 | Swift 6、SwiftUI、iPadOS / macOS 26 |
 | App 內文字與書面回答使用**英文** | App 內所有文字皆為英文 |
 
-它把底層訊號處理、電腦視覺與裝置端 AI 結合起來，讓音樂科技成為可以親手探索的東西，而不只是讀到的知識。比賽之後仍持續開發 —— Signal Lab、Play Along 與混合式 Tone Assistant 都是賽後加入的。
+它把底層訊號處理、電腦視覺與裝置端 AI 結合起來，讓音樂科技成為可以親手探索的東西，而不只是讀到的知識。當初提交給 Apple 評審的原始壓縮檔保留於 [RiffNode.swiftpm.zip](RiffNode.swiftpm.zip)（同時附於 [GitHub Release](https://github.com/RiffNode/riffnode-wwdc2026/releases/tag/v1.0)）；`RiffNode.swiftpm/` 則是賽後持續精進的版本，陸續加入了 Signal Lab、Play Along、Stage Mode、Neural Amp Modeler 與混合式 Tone Assistant。
 
-### 媒體報導
+### 媒體報導與校方專訪
 
-| 日期 | 媒體 | 報導 |
+| 日期 | 媒體／單位 | 報導／影片 |
 |---|---|---|
+| 2026-07-22 | 國立臺灣海洋大學資工系（YouTube） | [相信自己，海大資工可以幫助你](https://www.youtube.com/watch?v=r2JHqG0WFHk) |
+| 2026-05-11 | 1111 人力銀行 | [海大生開發AI吉他效果器APP 獲蘋果 WWDC學生挑戰賽](https://www.1111.com.tw/news/165780/amp/) |
+| 2026-05-08 | 國立臺灣海洋大學 NTOU | [海大梁祐嘉開發吉他效果器APP 獲蘋果WWDC26學生挑戰賽獎](https://mprp.ntou.edu.tw/p/404-1017-124963.php?Lang=zh-tw) *（登上[海大首頁](https://www.ntou.edu.tw)與[海大資工系首頁](https://cse.ntou.edu.tw)焦點）* |
 | 2026-05-08 | 中央社 CNA | [海大梁祐嘉開發吉他效果器APP 獲蘋果WWDC學生挑戰賽獎](https://www.cna.com.tw/postwrite/chi/432895) |
 | 2026-05-08 | 聯合報 | [蘋果WWDC26學生挑戰賽 海大梁祐嘉吉他APP獲獎](https://udn.com/news/story/6928/9489917) |
+| 2026-05-08 | 中華日報／LINE TODAY | [海大學生梁祐嘉奪蘋果獎 研發吉他App成台灣之光](https://today.line.me/tw/v3/article/qozD97K) |
 | 2026-05-08 | yam 蕃薯藤 | [海大梁祐嘉開發吉他效果器APP 奪蘋果WWDC26學生大獎](https://n.yam.com/Article/20260508583843) |
-| 2026-05-11 | 1111 人力銀行 | [海大生開發AI吉他效果器APP 獲蘋果 WWDC學生挑戰賽](https://www.1111.com.tw/news/165780/amp/) |
+| 2026-05-08 | 商傳媒 SunMedia | [海大梁祐嘉開發吉他效果器APP 奪蘋果WWDC26學生大獎](https://sunmedia.tw/news/collaborative/18cmhwJUr281cm8jxctonsG8tKdrwHQ1dbg9ths3lkpM5nC41pFB) |
+| 2026-05-08 | MarketersGo | [海大梁祐嘉開發吉他效果器APP 奪蘋果WWDC26學生大獎](https://www.marketersgo.com/%E5%AA%92%E9%AB%94%E6%96%B0%E8%81%9E/202605/%E6%B5%B7%E5%A4%A7%E6%A2%81%E7%A5%90%E5%98%89%E9%96%8B%E7%99%BC%E5%90%89%E4%BB%96%E6%95%88%E6%9E%9C%E5%99%A8app%E3%80%80%E5%A5%AA%E8%98%8B%E6%9E%9Cwwdc26%E5%AD%B8%E7%94%9F%E5%A4%A7%E7%8D%8E/) |
 | 2026-04-20 | 數位時代 | [蘋果Swift Student Challenge揭曉，台灣8人得獎！](https://www.bnext.com.tw/article/90716/swift-student-challenge) |
 | 2026-04-15 | NOWnews 今日新聞 | [蘋果WWDC學生賽8台生獲獎！](https://www.nownews.com/news/6807253) |
+| 2026-04-15 | 壹哥的科技生活／LINE TODAY | [從 8 名 Swift Student Challenge 得獎學生看趨勢：AI 正在重構新世代開發者的競爭能力](https://today.line.me/tw/v3/article/kEo3j5L) |
+| 2026-04-14 | ETtoday 新聞雲 | [蘋果WWDC學生挑戰賽創紀錄 8組獲獎、「晶片製程模擬」台味十足](https://www.ettoday.net/news/20260414/3148433.htm) |
 | 2026-04-14 | T客邦 | [蘋果 WWDC26 學生挑戰賽：台灣 8 位學生獲獎](https://www.techbang.com/posts/128826-apple-wwdc26-taiwan-students-ai-ar-winners) |
 | 2026-04-14 | 聯合新聞網 科技 | [蘋果WWDC 2026 Swift學生挑戰賽：台灣8名學子入圍創紀錄](https://tech.udn.com/tech/story/123153/9439619) |
+| 2026-04-14 | BigMedia 鉅聞天下 | [台灣學生WWDC大放異彩！8組作品獲獎創紀錄 晶片製程模擬App展現濃厚台灣特色](https://www.bigmedia.com.tw/article/1776154821815) |
+| 2026-04-13 | 自由時報 3C科技 | [蘋果2026 WWDC學生挑戰賽！台灣8名學子獲獎 創歷年新高](https://3c.ltn.com.tw/news/65700) |
 | 2026-04-13 | 科技新報 | [歷年來最多！2026 WWDC Swift Student Challenge 獲獎學生達 8 位](https://technews.tw/2026/04/13/2026-wwdc-swift-student-challenge-taiwan/) |
-
-## 未來規劃
-
-- 音訊路由變更與中斷（拔掉錄音介面、來電）後完整恢復
-- 分析 tap 與介面之間改用無鎖 ring buffer
-- 手勢（Vision）相機在不同畫面間的生命週期
-- EQ 曲線依實際濾波器響應繪製
-- 長伴奏串流播放，並與節拍器、Looper 同步
+| 2026-04-13 | 癮科技 Cool3c | [台灣 8 名學生入圍蘋果 WWDC 2026 Swift 挑戰賽 生成式 AI 時代創意為王](https://www.cool3c.com/article/247715) |
+| 2026-04-13 | Mashdigi | [蘋果WWDC 2026 Swift學生挑戰賽：台灣8名學子入圍創紀錄，從生成式AI輔助開發看見「創意為王」](https://mashdigi.com/apples-wwdc-2026-swift-student-challenge-a-record-breaking-8-students-from-taiwan-were-shortlisted-showcasing-creativity-is-king-in-generative-ai-assisted-development/) |
 
 ## 致謝
 
